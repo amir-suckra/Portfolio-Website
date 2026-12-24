@@ -7,44 +7,51 @@
 
   const themeToggle = document.querySelector('.theme-toggle');
   const htmlEl = document.documentElement;
-  const storedTheme = localStorage.getItem('theme');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  if (storedTheme) {
-    htmlEl.setAttribute('data-theme', storedTheme);
-  } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
-    htmlEl.setAttribute('data-theme', 'light');
+  // The theme itself is set by a small script in each page's <head>, before first paint.
+  // CSS shows the matching icon; the label is kept in step here.
+  function updateThemeLabel() {
+    const isLight = htmlEl.getAttribute('data-theme') === 'light';
+    themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
   }
 
   if (themeToggle) {
+    updateThemeLabel();
     themeToggle.addEventListener('click', () => {
-      const current = htmlEl.getAttribute('data-theme');
-      const next = current === 'light' ? 'dark' : 'light';
+      const next = htmlEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       htmlEl.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateThemeIcon(next);
+      try { localStorage.setItem('theme', next); } catch (e) { /* storage blocked: keep it for this page only */ }
+      updateThemeLabel();
     });
-  }
-
-  function updateThemeIcon(theme) {
-    if (!themeToggle) return;
-    themeToggle.setAttribute('aria-label', theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
-    themeToggle.textContent = theme === 'light' ? '☀️' : '🌙';
   }
 
   const hamburger = document.querySelector('.nav__hamburger');
   const navList = document.querySelector('.nav__list');
 
   if (hamburger && navList) {
+    const isMenuOpen = () => hamburger.getAttribute('aria-expanded') === 'true';
+    const setMenu = (open) => {
+      hamburger.setAttribute('aria-expanded', String(open));
+      navList.classList.toggle('nav__list--open', open);
+    };
     hamburger.addEventListener('click', () => {
-      const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
-      hamburger.setAttribute('aria-expanded', !isOpen);
-      navList.classList.toggle('nav__list--open');
+      const open = !isMenuOpen();
+      setMenu(open);
+      if (open) navList.querySelector('.nav__link').focus();
     });
     document.querySelectorAll('.nav__link').forEach((link) => {
-      link.addEventListener('click', () => {
-        hamburger.setAttribute('aria-expanded', 'false');
-        navList.classList.remove('nav__list--open');
-      });
+      link.addEventListener('click', () => setMenu(false));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isMenuOpen()) {
+        setMenu(false);
+        hamburger.focus();
+      }
+    });
+    // Tabbing past the header closes the menu, so focus never lands behind it
+    document.addEventListener('focusin', (e) => {
+      if (isMenuOpen() && !e.target.closest('header')) setMenu(false);
     });
   }
 
@@ -57,14 +64,16 @@
     filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         const filter = btn.getAttribute('data-filter');
-        filterBtns.forEach((b) => b.classList.remove('filter-btn--active'));
-        btn.classList.add('filter-btn--active');
+        filterBtns.forEach((b) => {
+          b.classList.toggle('filter-btn--active', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
         projectCards.forEach((card) => {
           const category = card.getAttribute('data-category');
           const show = filter === 'all' || category === filter;
           card.style.opacity = '0';
-          card.style.transform = 'scale(0.95)';
-          card.style.transition = 'opacity 0.2s ease, transform 0.2s ease';
+          if (!reduceMotion.matches) card.style.transform = 'scale(0.95)';
+          card.style.transition = reduceMotion.matches ? 'opacity 0.2s ease' : 'opacity 0.2s ease, transform 0.2s ease';
           setTimeout(() => {
             if (show) {
               card.style.display = '';
@@ -202,7 +211,7 @@
       iframe.setAttribute('allow', 'autoplay; fullscreen');
       frame.classList.add('is-playing');
       frame.replaceChildren(iframe);
-      frame.scrollIntoView({ behavior: 'smooth', block: 'end' });
+      frame.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'end' });
       iframe.addEventListener('load', () => iframe.focus());
     });
   });
