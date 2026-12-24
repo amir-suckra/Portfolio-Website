@@ -5,7 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Coursework &amp; Competitions | Amir Suckra Engineering Portfolio</title>
   <meta name="description" content="Amir Suckra's engineering coursework at Bergen County Technical High School – Teterboro, dual enrollment programs, and NASA HUNCH and StellarXplorers competitions.">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t)})()</script>
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="canonical" href="https://portfolio-website-rho-azure-94.vercel.app/coursework.html">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amir Suckra Engineering Portfolio">
+  <meta property="og:title" content="Coursework &amp; Competitions | Amir Suckra Engineering Portfolio">
+  <meta property="og:description" content="Amir Suckra&#x27;s engineering coursework at Bergen County Technical High School – Teterboro, dual enrollment programs, and NASA HUNCH and StellarXplorers competitions.">
+  <meta property="og:url" content="https://portfolio-website-rho-azure-94.vercel.app/coursework.html">
+  <meta property="og:image" content="https://portfolio-website-rho-azure-94.vercel.app/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Amir Suckra, Engineering Portfolio, with a portrait of Amir">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
@@ -22,8 +37,8 @@
       </ul>
     </nav>
     <div class="nav__actions">
-      <button class="theme-toggle" aria-label="Switch to light mode">🌙</button>
-      <button class="nav__hamburger" aria-expanded="false" aria-controls="navList" aria-label="Toggle menu">
+      <button type="button" class="theme-toggle" aria-label="Switch to light mode"><svg class="icon theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      <button type="button" class="nav__hamburger" aria-expanded="false" aria-controls="navList" aria-label="Toggle menu">
         <span class="hamburger__line"></span>
         <span class="hamburger__line"></span>
         <span class="hamburger__line"></span>
@@ -35,9 +50,9 @@
 <main>
   <section class="section">
     <div class="container">
-      <div class="section__header" style="text-align: left;">
-        <h2>Coursework &amp; Competitions</h2>
-        <p style="margin: 0;">Four years in the Aerospace Engineering major at Bergen County Technical High School – Teterboro, AP Computer Science Principles, college engineering credit through dual enrollment, and two national aerospace competitions.</p>
+      <div class="section__header section__header--left">
+        <h1>Coursework &amp; Competitions</h1>
+        <p>What I designed, built, and tested in four years of the Aerospace Engineering major at Bergen County Technical High School – Teterboro, plus dual enrollment and two national aerospace competitions.</p>
       </div>
 
       <nav class="page-toc" aria-label="On this page">
@@ -48,7 +63,6 @@
 
       <!-- ===================== ENGINEERING COURSES ===================== -->
       <h2 class="cw-heading" id="courses">Engineering Courses</h2>
-      <p class="cw-lead">The Aerospace Engineering major at Bergen Tech Teterboro runs as a four-year sequence: one engineering course in 9th grade, then major courses every year after. Each course is project-based, so most units end with something designed, built, tested, and documented.</p>
 
       <article class="course-card">
         <header class="course-card__header">
@@ -61,19 +75,17 @@
             <span class="skill__tag">Team Projects</span>
           </div>
         </header>
-        <p>The foundation course for the major. It covers how aircraft fly (the four forces of flight, center of gravity, stability, control surfaces, aerodynamic forces and the atmosphere), the history of space exploration, and the engineering design process. Students practice it on hands-on team builds and write formal technical reports.</p>
-        <h4>Work from this course</h4>
         <ul class="example-list">
           <li><strong><a href="projects/seaperch.html">SEAPERCH underwater ROV</a>.</strong> Team AQUADUCKS robot with a 3D-printed hook; trimming excess frame cut our average obstacle-course time from 25.4 s to 22.1 s.</li>
           <li><strong><a href="projects/airfoil-design.html">Airfoil design: NACA 23018</a>.</strong> JavaFoil lift and drag analysis from 0° to 30°, then a 3D wing section modeled in Inventor.</li>
           <li><strong><a href="projects/puzzle-cube.html">Puzzle cube</a>.</strong> Five interlocking pieces made from 27 scrap hardwood cubes, built to a client design brief.</li>
-          <li><strong>Balsa glider.</strong> I built and trimmed a glider using control flaps and nose weight. My write-up looks honestly at why it would not fly straight and what the best fliers had in common (large swept wings, tall vertical stabilizers).</li>
-          <li><strong>Astronaut boredom research.</strong> As a four-person team, I researched and wrote a problem identification paper on how isolation and boredom on long-duration missions affect astronaut safety, nutrition, and mental health.</li>
+          <li><strong>Balsa glider.</strong> I built and trimmed a glider using control flaps and nose weight, then wrote up why it would not fly straight and what the best fliers had in common.</li>
+          <li><strong>Astronaut boredom research.</strong> As a four-person team, we researched and wrote a paper on how isolation and boredom on long missions affect astronaut safety, nutrition, and mental health.</li>
         </ul>
         <div class="course-figures">
-          <figure><a href="assets/images/projects/seaperch-rov.webp" target="_blank" rel="noopener"><img decoding="async" width="640" height="480" src="assets/images/projects/seaperch-rov-sm.webp" alt="SEAPERCH ROV (Team AQUADUCKS)" loading="lazy"></a><figcaption>SEAPERCH ROV (Team AQUADUCKS)</figcaption></figure>
-          <figure><a href="assets/images/projects/airfoil-naca23018-cad.webp" target="_blank" rel="noopener"><img decoding="async" width="640" height="619" src="assets/images/projects/airfoil-naca23018-cad-sm.webp" alt="NACA 23018 wing section in Inventor" loading="lazy" class="is-diagram"></a><figcaption>NACA 23018 wing section in Inventor</figcaption></figure>
-          <figure><a href="assets/images/projects/puzzle-cube-sketches.webp" target="_blank" rel="noopener"><img width="640" height="322" decoding="async" src="assets/images/projects/puzzle-cube-sketches-sm.webp" alt="Puzzle cube piece sketches" loading="lazy"></a><figcaption>Puzzle cube piece sketches</figcaption></figure>
+          <figure><a href="projects/seaperch.html"><img decoding="async" width="640" height="480" src="assets/images/projects/seaperch-rov-sm.webp" alt="SEAPERCH ROV built by Team AQUADUCKS" loading="lazy"></a><figcaption>SEAPERCH ROV (Team AQUADUCKS)</figcaption></figure>
+          <figure><a href="projects/airfoil-design.html"><img decoding="async" width="640" height="619" src="assets/images/projects/airfoil-naca23018-cad-sm.webp" alt="NACA 23018 wing section in Inventor" loading="lazy" class="is-diagram"></a><figcaption>NACA 23018 wing section</figcaption></figure>
+          <figure><a href="projects/puzzle-cube.html"><img decoding="async" width="640" height="322" src="assets/images/projects/puzzle-cube-sketches-sm.webp" alt="Puzzle cube piece sketches" loading="lazy"></a><figcaption>Puzzle cube piece sketches</figcaption></figure>
         </div>
       </article>
 
@@ -88,27 +100,24 @@
             <span class="skill__tag">Systems Engineering</span>
           </div>
         </header>
-        <p>This course is built on <em>Engineer Your World</em>, the University of Texas at Austin's high school engineering curriculum. Each unit is a full design challenge with a real customer: define the problem, gather user needs, benchmark existing products, generate and compare concepts with tools like Pugh charts and functional models, then build, test, and pitch a solution.</p>
-        <h4>Work from this course</h4>
         <ul class="example-list">
+          <li><strong><a href="projects/safer-buildings.html">Safer buildings</a>.</strong> Earthquake safety for an apartment building in Imphal, India: a balsa scale model with a pendulum mass damper, tested on a shake table.</li>
           <li><strong><a href="projects/pinhole-camera.html">Pinhole camera</a>.</strong> An accessible lensless camera for an arts program serving people with limited hand dexterity.</li>
-          <li><strong>Reverse engineering a flashlight.</strong> Our team took apart a competitor's flashlight to see how it works. We interviewed users to learn what they need, benchmarked performance, mapped functions, and generated redesign ideas, then made a pitch to "management" for the strongest one.</li>
-          <li><strong><a href="projects/safer-buildings.html">Safer buildings</a>.</strong> Data-driven earthquake safety for an apartment building in Imphal, India: a balsa scale model with a pendulum mass damper, tested on a shake table.</li>
-          <li><strong>Camera payload systems project.</strong> A subsystem team built a payload that survived repeated launches and captured a photo. It came in overweight, and taught me that subsystem teams have to communicate from day one.</li>
+          <li><strong>Camera payload.</strong> A subsystem team built a payload that survived repeated launches and captured a photo. It came in overweight, and taught me that subsystem teams have to communicate from day one.</li>
+          <li><strong>Reverse engineering a flashlight.</strong> Our team took apart a competitor's flashlight, interviewed users, benchmarked performance, and pitched the strongest redesign to &ldquo;management.&rdquo;</li>
           <li><strong>Engineering careers.</strong> I researched and presented on civil engineering as a profession.</li>
         </ul>
         <div class="course-figures">
-          <figure><a href="assets/images/projects/pinhole-design-sketch.webp" target="_blank" rel="noopener"><img decoding="async" width="424" height="640" src="assets/images/projects/pinhole-design-sketch-sm.webp" alt="Pinhole camera design sketch" loading="lazy" class="is-diagram"></a><figcaption>Pinhole camera design sketch</figcaption></figure>
-          <figure><a href="assets/images/projects/safer-buildings-mass-damper.webp" target="_blank" rel="noopener"><img decoding="async" width="480" height="640" src="assets/images/projects/safer-buildings-mass-damper-sm.webp" alt="Safer Buildings scale model with pendulum mass damper" loading="lazy"></a><figcaption>Safer Buildings scale model with mass damper</figcaption></figure>
-          <figure><a href="assets/images/projects/payload-parachutes.webp" target="_blank" rel="noopener"><img decoding="async" width="480" height="640" src="assets/images/projects/payload-parachutes-sm.webp" alt="Camera payload and parachutes" loading="lazy"></a><figcaption>Camera payload and parachutes</figcaption></figure>
-          <figure><a href="assets/images/projects/payload-electronics.webp" target="_blank" rel="noopener"><img width="480" height="640" decoding="async" src="assets/images/projects/payload-electronics-sm.webp" alt="Payload electronics" loading="lazy"></a><figcaption>Payload electronics</figcaption></figure>
+          <figure><a href="projects/safer-buildings.html"><img decoding="async" width="480" height="640" src="assets/images/projects/safer-buildings-mass-damper-sm.webp" alt="Safer Buildings scale model with pendulum mass damper" loading="lazy"></a><figcaption>Safer Buildings model with mass damper</figcaption></figure>
+          <figure><a href="projects/pinhole-camera.html"><img decoding="async" width="424" height="640" src="assets/images/projects/pinhole-design-sketch-sm.webp" alt="Pinhole camera design sketch" loading="lazy" class="is-diagram"></a><figcaption>Pinhole camera design sketch</figcaption></figure>
+          <figure><a href="projects/aerospace-engineering-principles.html#gallery"><img decoding="async" width="480" height="640" src="assets/images/projects/payload-parachutes-sm.webp" alt="Camera payload and parachutes" loading="lazy"></a><figcaption>Camera payload and parachutes</figcaption></figure>
         </div>
       </article>
 
       <article class="course-card">
         <header class="course-card__header">
           <span class="course-card__year">10th grade · 2024–25 · Project Lead The Way</span>
-          <h3>Digital Electronics (PLTW)</h3>
+          <h3>Digital Electronics (PLTW) <a class="course-card__more" href="projects/digital-electronics.html">Project page →</a></h3>
           <div class="skill__tags">
             <span class="skill__tag">Boolean Logic</span>
             <span class="skill__tag">K-Maps</span>
@@ -118,14 +127,12 @@
             <span class="skill__tag">Arduino</span>
           </div>
         </header>
-        <p>Digital Electronics is a Project Lead The Way (PLTW) course on the circuits inside every modern device. It moves through four units: foundations of electronics (components, analog vs. digital signals, the 555 timer, soldering), combinational logic (truth tables, Boolean algebra, De Morgan's theorems, Karnaugh maps, NAND/NOR-only design, number systems and adders), sequential logic (flip-flops, shift registers, synchronous and asynchronous counters), and controlling real-world systems with state machines and microcontrollers. Designs are simulated in Multisim before being built on a breadboard.</p>
-        <h4>Work from this course</h4>
         <ul class="example-list">
-          <li>A soldered random number generator, a majority-vote machine, a fireplace safety controller, a seven-segment display circuit, counters and state machines, and Arduino microcontroller sketches. <a href="projects/digital-electronics.html">See the full Digital Electronics write-up</a>.</li>
+          <li><strong><a href="projects/digital-electronics.html">Digital logic projects</a>.</strong> A soldered random number generator, a majority-vote machine, a fireplace safety controller, a seven-segment display circuit, counters and state machines, and Arduino microcontroller sketches.</li>
         </ul>
         <div class="course-figures">
-          <figure><a href="assets/images/projects/multisim-counter-display.webp" target="_blank" rel="noopener"><img decoding="async" width="640" height="409" src="assets/images/projects/multisim-counter-display-sm.webp" alt="Counter with seven-segment displays (Multisim)" loading="lazy" class="is-diagram"></a><figcaption>Counter with seven-segment displays (Multisim)</figcaption></figure>
-          <figure><a href="assets/images/projects/multisim-sequential-circuit.webp" target="_blank" rel="noopener"><img decoding="async" width="640" height="220" src="assets/images/projects/multisim-sequential-circuit-sm.webp" alt="Sequential logic circuit (Multisim)" loading="lazy" class="is-diagram"></a><figcaption>Sequential logic circuit (Multisim)</figcaption></figure>
+          <figure><a href="projects/digital-electronics.html"><img decoding="async" width="640" height="409" src="assets/images/projects/multisim-counter-display-sm.webp" alt="Counter with seven-segment displays in Multisim" loading="lazy" class="is-diagram"></a><figcaption>Counter with seven-segment displays (Multisim)</figcaption></figure>
+          <figure><a href="projects/digital-electronics.html"><img decoding="async" width="640" height="220" src="assets/images/projects/multisim-sequential-circuit-sm.webp" alt="Sequential logic circuit in Multisim" loading="lazy" class="is-diagram"></a><figcaption>Sequential logic circuit (Multisim)</figcaption></figure>
         </div>
       </article>
 
@@ -140,37 +147,29 @@
             <span class="skill__tag">Flow Visualization</span>
           </div>
         </header>
-        <p>This course applies programming and analysis to aerospace problems. Students learn MATLAB from the ground up (variables, arrays and matrix operations, order of operations, input/output, plotting), then use it to clean real data sets, visualize results, and compare aerodynamic designs without building a physical model for every idea.</p>
-        <h4>Work from this course</h4>
         <ul class="example-list">
-          <li><strong>Rocket nose cone study.</strong> I researched conical, tangent and secant ogive, ellipsoidal, parabolic, and Haack-series nose cones, then wrote predictions for which speed regime each shape suits best. I modeled the shapes and used MATLAB to import each STL file, extract its profile, and visualize the pressure distribution, stagnation points, and flow separation around it. I compared the cones at 25–100 m/s and made the case for the tangent ogive as the best balance of low flow disturbance and internal volume.</li>
-          <li><strong>Drag optimization.</strong> I redesigned my nose cone to be sharper and slimmer to reduce pressure drag, then re-ran the analysis. The redesign's pressure range was wider, but its average performance was better than the original.</li>
+          <li><strong><a href="projects/nose-cone-study.html">Rocket nose cone study</a>.</strong> I modeled nose cone shapes, compared them in MATLAB at 25–100 m/s, made the case for the tangent ogive, then redesigned my own cone to reduce pressure drag.</li>
           <li><strong>Flight telemetry analysis.</strong> I wrote a MATLAB script that imports a flight-telemetry spreadsheet, removes rows with missing altitude, velocity, or chamber-pressure data, calculates the mean velocity between 25 and 50 km altitude, and plots the flight profile colored by velocity.</li>
-          <li><strong>MATLAB programming.</strong> I completed a series of programming assignments, including array and bar-graph exercises, a scholarship-eligibility script, and a data-audit activity.</li>
+          <li><strong>MATLAB programming.</strong> I completed a series of assignments, including array and bar-graph exercises, a scholarship-eligibility script, and a data-audit activity.</li>
         </ul>
         <div class="course-figures">
-          <figure><a href="assets/images/projects/nosecone-shapes.webp" target="_blank" rel="noopener"><img decoding="async" width="640" height="314" src="assets/images/projects/nosecone-shapes-sm.webp" alt="Four nose cone profiles modeled for comparison" loading="lazy" class="is-diagram"></a><figcaption>Four nose cone profiles modeled for comparison</figcaption></figure>
-          <figure><a href="assets/images/projects/nosecone-pressure-map.webp" target="_blank" rel="noopener"><img decoding="async" width="640" height="312" src="assets/images/projects/nosecone-pressure-map-sm.webp" alt="MATLAB pressure map and streamlines" loading="lazy" class="is-diagram"></a><figcaption>MATLAB pressure map and streamlines</figcaption></figure>
-          <figure><a href="assets/images/projects/nosecone-drag-optimized.webp" target="_blank" rel="noopener"><img width="640" height="259" decoding="async" src="assets/images/projects/nosecone-drag-optimized-sm.webp" alt="Optimized cone: drag distribution" loading="lazy" class="is-diagram"></a><figcaption>Optimized cone: drag distribution</figcaption></figure>
+          <figure><a href="projects/nose-cone-study.html"><img decoding="async" width="640" height="312" src="assets/images/projects/nosecone-pressure-map-sm.webp" alt="MATLAB pressure map and streamlines around a nose cone" loading="lazy" class="is-diagram"></a><figcaption>MATLAB pressure map and streamlines</figcaption></figure>
+          <figure><a href="projects/nose-cone-study.html"><img decoding="async" width="640" height="314" src="assets/images/projects/nosecone-shapes-sm.webp" alt="Four nose cone profiles modeled for comparison" loading="lazy" class="is-diagram"></a><figcaption>Four nose cone profiles</figcaption></figure>
         </div>
       </article>
 
       <article class="course-card">
         <header class="course-card__header">
           <span class="course-card__year">11th grade · 2025–26 · College Board AP</span>
-          <h3>AP Computer Science Principles <a class="course-card__more" href="projects/blockbreak.html">Final project →</a></h3>
+          <h3>AP Computer Science Principles <a class="course-card__more" href="projects/blockbreak.html">Project page →</a></h3>
           <div class="skill__tags">
             <span class="skill__tag">JavaScript</span>
             <span class="skill__tag">p5.js</span>
             <span class="skill__tag">Algorithms</span>
-            <span class="skill__tag">Data</span>
-            <span class="skill__tag">Impact of Computing</span>
           </div>
         </header>
-        <p>AP Computer Science Principles is the College Board's introductory college-level computing course. It is built around five big ideas: creative development, data, algorithms and programming, computer systems and networks, and the impact of computing on society. Students learn to design programs collaboratively, work with lists and procedures, reason about algorithms, understand how the internet works, and weigh issues like privacy, bias, and security. The AP score combines an end-of-course exam (70%) with the <em>Create</em> performance task (30%), an original program each student designs and builds that must use a list, a procedure with a parameter, and an algorithm with sequencing, selection, and iteration.</p>
-        <h4>Work from this course</h4>
         <ul class="example-list">
-          <li><strong><a href="projects/blockbreak.html">BlockBreak (final project)</a>.</strong> A five-level block-breaking game I designed and programmed in JavaScript with p5.js. It has a paddle, ball physics, collision detection, scoring, lives, and rising difficulty, and I refined it through user testing. You can play it in the browser, on a computer or a phone, on its project page.</li>
+          <li><strong><a href="projects/blockbreak.html">BlockBreak (final project)</a>.</strong> A five-level block-breaking game I designed and programmed in JavaScript with p5.js, then refined through user testing. You can play it in the browser.</li>
         </ul>
         <div class="course-figures">
           <figure><a href="projects/blockbreak.html#play"><img decoding="async" width="960" height="600" src="assets/video/blockbreak-after-poster.webp" alt="BlockBreak gameplay: orange blocks, a ball, and a paddle with score, level, and lives" loading="lazy"></a><figcaption>BlockBreak: play it on the project page</figcaption></figure>
@@ -187,12 +186,14 @@
             <span class="skill__tag">Requirements</span>
           </div>
         </header>
-        <p>The senior capstone for the major. This year the seminar is built around a real NASA HUNCH design challenge. Teams spend the first unit defining the problem before designing anything: they work out who the user is, the environment, requirements and constraints, existing solutions, and what they still need to learn, and finish with a final problem brief. <a href="#hunch">More on my HUNCH project below.</a></p>
+        <ul class="example-list">
+          <li><strong><a href="projects/nasa-hunch.html">NASA HUNCH: Pneumatic Tools on Mars</a>.</strong> This year's senior capstone is built around our NASA HUNCH design challenge. <a href="#hunch">Summary below.</a></li>
+        </ul>
       </article>
 
       <!-- ===================== DUAL ENROLLMENT ===================== -->
       <h2 class="cw-heading" id="dual-enrollment">Dual Enrollment</h2>
-      <p class="cw-lead">Alongside the high school sequence, I've earned college credit through dual enrollment with three universities. In dual enrollment, high school students take college-level courses and earn transcripted credit from the partner university while still in high school.</p>
+      <p class="cw-lead">College credit I've earned alongside high school, through three universities.</p>
 
       <div class="de-grid">
         <article class="de-card">
@@ -200,21 +201,19 @@
           <span class="course-card__year">Sept 2024 – Jan 2025</span>
           <h3>William Paterson University of New Jersey</h3>
           <p class="de-card__field">Dual Enrollment · Engineering</p>
-          <p>William Paterson's dual enrollment program lets New Jersey high school students take college-level courses, taught at their own high school or through the university, and earn William Paterson credit.</p>
         </article>
         <article class="de-card">
-          <div class="org-logo org-logo--sm"><img decoding="async" src="assets/images/logos/ut-austin.webp" alt="The University of Texas at Austin seal" width="200" height="200"></div>
+          <div class="org-logo org-logo--sm"><img decoding="async" src="assets/images/logos/ut-austin.webp" alt="The University of Texas at Austin seal" width="227" height="227"></div>
           <span class="course-card__year">Jan 2025 – June 2025</span>
           <h3>The University of Texas at Austin</h3>
           <p class="de-card__field">Dual Enrollment · Engineering</p>
-          <p>UT Austin's Cockrell School of Engineering created <em>Engineer Your World</em>, a high school engineering curriculum that offers an optional dual enrollment pathway to earn UT college credit. Engineer Your World is the curriculum my Aerospace Engineering Principles course was built on: user-centered design, reverse engineering, data-driven decisions, and systems engineering.</p>
+          <p><em>Engineer Your World</em>, the curriculum behind my <a href="projects/aerospace-engineering-principles.html">Aerospace Engineering Principles</a> course.</p>
         </article>
         <article class="de-card">
-          <div class="org-logo org-logo--sm"><img decoding="async" src="assets/images/logos/njit.webp" alt="New Jersey Institute of Technology seal" width="200" height="200"></div>
+          <div class="org-logo org-logo--sm"><img decoding="async" src="assets/images/logos/njit.webp" alt="New Jersey Institute of Technology seal" width="240" height="240"></div>
           <span class="course-card__year">Sept 2025 – June 2026</span>
           <h3>New Jersey Institute of Technology</h3>
           <p class="de-card__field">Dual Enrollment</p>
-          <p>NJIT's dual enrollment program partners with New Jersey high schools to offer college-credit courses taught by teachers certified as NJIT adjunct faculty, so students earn NJIT credit while staying in their high school classroom.</p>
         </article>
       </div>
 
@@ -223,10 +222,10 @@
 
       <article class="course-card" id="hunch">
         <header class="course-card__header course-card__header--logo">
-          <div class="org-logo"><img decoding="async" src="assets/images/logos/nasa-hunch.webp" alt="NASA HUNCH logo" width="274" height="184"></div>
+          <div class="org-logo"><img decoding="async" src="assets/images/logos/nasa-hunch.webp" alt="NASA HUNCH logo" width="240" height="161"></div>
           <div>
-          <span class="course-card__year">2026–27 · Current</span>
-          <h3>NASA HUNCH: Pneumatic Tools on Mars</h3>
+          <span class="course-card__year">2026–27 · In progress</span>
+          <h3>NASA HUNCH: Pneumatic Tools on Mars <a class="course-card__more" href="projects/nasa-hunch.html">Project page →</a></h3>
           <div class="skill__tags">
             <span class="skill__tag">Design &amp; Engineering</span>
             <span class="skill__tag">CAD</span>
@@ -235,33 +234,24 @@
           </div>
           </div>
         </header>
-        <p><strong>NASA HUNCH</strong> (High school students United with NASA to Create Hardware) partners NASA with high schools across the country. Students design and build real products for NASA and the International Space Station, from flight hardware to tools and crew equipment.</p>
-        <p>My team is working on <strong>Pneumatic Tools on Mars</strong>. Replacement batteries and parts take months to reach Mars, and batteries degrade and can't be repaired there. A compressed-gas tank, by contrast, could be refilled from the thin CO₂ atmosphere, and a mechanical tool could be repaired with a 3D printer. The challenge is to design, build, and test a <strong>3D-printed, air-powered motor and tool</strong> running on a 12 oz tank at 80 psi. The tool must either drive a 4-inch bolt into a locking nut or cut through 1/8″ aluminum angle, while staying easy to take apart and repair when parts wear out.</p>
-        <h4>My contributions so far (design &amp; engineering)</h4>
-        <ul class="example-list">
-          <li><strong>Defining the problem.</strong> Restating NASA's challenge in plain language, building a known / need-to-know / research-next table, and drafting the team's problem statement.</li>
-          <li><strong>Identifying the deciding constraint.</strong> I argued that repairability (being able to take the tool apart and put it back together) is the requirement most likely to eliminate weak designs. It will shape how we seal and fasten the tool, and we can verify it by repeatedly disassembling and reassembling our prototypes.</li>
-          <li><strong>Studying existing solutions.</strong> Researching hydraulic and pneumatic tools showed us that the design has to release or recirculate exhaust gas safely, and that the limited gas pressure we can use is a constraint we can't ignore.</li>
-          <li><strong>Scoping the problem statement.</strong> We were tempted to include an ergonomic grip but cut it from the problem statement to keep the focus on the requirements that matter most. I also gave and received structured feedback in project briefings with other teams.</li>
-        </ul>
+        <p>My team is designing a 3D-printed, air-powered motor and tool that could be repaired on Mars. So far I've worked on defining the problem, argued that repairability is the deciding constraint, studied existing pneumatic and hydraulic tools, and helped scope our problem statement.</p>
       </article>
 
       <article class="course-card">
         <header class="course-card__header course-card__header--logo">
-          <div class="org-logo"><img decoding="async" src="assets/images/logos/stellarxplorers.webp" alt="StellarXplorers Space STEM Program logo" width="449" height="445"></div>
+          <div class="org-logo"><img decoding="async" src="assets/images/logos/stellarxplorers.webp" alt="StellarXplorers Space STEM Program logo" width="240" height="238"></div>
           <div>
           <span class="course-card__year">Current</span>
           <h3>StellarXplorers: National High School Space Challenge</h3>
           <div class="skill__tags">
-            <span class="skill__tag">Team Member</span>
+            <span class="skill__tag">Team Captain</span>
             <span class="skill__tag">Orbit Planning</span>
             <span class="skill__tag">Satellite Design</span>
             <span class="skill__tag">Systems Tool Kit (STK)</span>
           </div>
           </div>
         </header>
-        <p><strong>StellarXplorers</strong> is a national space-system design competition run by the Air &amp; Space Forces Association. Each round gives teams a realistic mission scenario with constraints. Teams then solve the kinds of problems real space engineers face: determining orbits, selecting satellite components within mass, power, and cost budgets, and planning launch vehicles. Teams train on and compete with <strong>Systems Tool Kit (STK)</strong>, the professional orbit and mission simulation software used across the aerospace industry. The strongest teams from the qualifying and semifinal rounds advance to a national finals competition each spring.</p>
-        <p>I compete as a member of my school's team, applying the orbital mechanics and systems engineering from my aerospace coursework to complete mission scenarios.</p>
+        <p>I'm the captain of my school's team in this national space-system design competition run by the Air &amp; Space Forces Association. We apply orbital mechanics and systems engineering to mission scenarios: determining orbits, selecting satellite components within mass, power, and cost budgets, and planning launch vehicles in Systems Tool Kit (STK).</p>
       </article>
 
       <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top: 2rem;">
@@ -276,12 +266,12 @@
   <div class="container footer__inner">
     <p class="footer__copy">&copy; 2026 Amir Suckra · Built for engineering coursework</p>
     <div class="socials" aria-label="Social links">
-      <a href="https://www.linkedin.com/in/amir-suckra-32a355405" target="_blank" rel="noopener" title="LinkedIn">in</a>
-      <a href="https://github.com/amir-suckra" target="_blank" rel="noopener" title="GitHub">gh</a>
+      <a href="https://www.linkedin.com/in/amir-suckra-32a355405" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+      <a href="https://github.com/amir-suckra" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
     </div>
   </div>
 </footer>
 
-<script src="js/main.js?v=2" defer></script>
+<script src="js/main.js?v=3" defer></script>
 </body>
 </html>
